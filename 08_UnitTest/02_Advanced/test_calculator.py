@@ -2,7 +2,7 @@ import unittest
 from calculator import add, subtract, multiply, divide 
 
 
-# Test the input data types
+# Testing the input data types
 
 class TestCalculator(unittest.TestCase):
 

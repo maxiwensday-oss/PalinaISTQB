@@ -2,7 +2,9 @@ import unittest
 from calculator import add, subtract, multiply, divide 
 
 
-# Using setUp, using Context Manager SubTest 
+# Using setUp, 
+# using Context Manager SubTest , 
+# Different Test Data within one TestCase
 
 class TestCalculator(unittest.TestCase):
 

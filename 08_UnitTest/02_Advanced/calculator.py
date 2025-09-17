@@ -23,3 +23,6 @@ def divide(a, b):
 def _validate_numbers(a,b):
     if not (isinstance(a , (int, float) ) and isinstance(b , (int, float) )):
         raise TypeError("Inputs must be numbers")
+    
+
+ 
