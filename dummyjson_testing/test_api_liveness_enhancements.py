@@ -20,7 +20,7 @@ ENDPOINTS = {
     "Carts by ID (id=1)": "/carts/1"
 }
 
-# Logging konfigurieren
+## Logging konfigurieren
 logging.basicConfig(
     filename="api_test.log",
     level=logging.INFO,
