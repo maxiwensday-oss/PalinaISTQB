@@ -1,0 +1,2 @@
+2025-09-18 15:44:50,585 - weather_api - INFO - Anfrage für Wetterdaten: lat=52.52, lon=13.405
+2025-09-18 15:44:51,041 - weather_api - INFO - Wetterdaten erfolgreich abgerufen (Koordinaten)
