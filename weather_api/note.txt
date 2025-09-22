@@ -1,2 +1,2 @@
 # .\.venv\Scripts\Activate.ps1 --> Aktiviert venv
-#  uvicorn weather_api.main:app --reload --> Starte FastAPI über uvicorn vom Projekt-Root
+#  uvicorn main:app --reload --> Starte FastAPI über uvicorn vom Projekt-Root
